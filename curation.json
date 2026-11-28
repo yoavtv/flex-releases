@@ -4336,6 +4336,17 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/the-hobbit-the-desolation-of-smaug-52cb84d913538.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1795906296
    }
   },
   "tv:114165": {
