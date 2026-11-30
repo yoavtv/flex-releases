@@ -4590,6 +4590,19 @@
     "by": "yoavifon",
     "at": 1795936621
    }
+  },
+  "movie:718930": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/527Kxta1PjtovdFbsBe3vxO6Zfw.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1796062555
+   }
   }
  },
  "bad_posters": {}
