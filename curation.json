@@ -4718,6 +4718,19 @@
     "by": "yoavifon",
     "at": 1796147597
    }
+  },
+  "movie:77": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/memento-575ca3c63853f.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1796157111
+   }
   }
  },
  "bad_posters": {}
