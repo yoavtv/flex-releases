@@ -5055,6 +5055,19 @@
     "by": "yoavifon",
     "at": 1796315252
    }
+  },
+  "movie:850": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/a-christmas-story-5fe2389d47b98.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1796326233
+   }
   }
  },
  "bad_posters": {}
