@@ -5042,6 +5042,19 @@
     "by": "yoavifon",
     "at": 1796193748
    }
+  },
+  "tv:50989": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/b1ETtsRPi1Pk05NLACLWxo3Z4f.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1796315249
+   }
   }
  },
  "bad_posters": {}
