@@ -434,13 +434,13 @@
     "at": 1791651184
    },
    "tv": {
-    "img": "https://image.tmdb.org/t/p/original/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
-    "cx": 33.3,
+    "img": "https://image.tmdb.org/t/p/original/bTGczYh4GSFjAPRrIb9oCi7CkSq.jpg",
+    "cx": 33.5,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1795616256
+    "at": 1796566084
    }
   },
   "movie:3782": {
@@ -1332,6 +1332,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791670918
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+    "cx": 81.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
    }
   },
   "movie:11423": {
@@ -1465,6 +1474,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791671416
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+    "cx": 80.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
    }
   },
   "movie:8363": {
@@ -3020,12 +3038,12 @@
    },
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-    "cx": 51.6,
+    "cx": 48.9,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1795616256
+    "at": 1796566084
    }
   },
   "movie:562": {
@@ -3355,12 +3373,12 @@
    },
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/vCpuBNMySzFO9DxLyN57oHEWxNs.jpg",
-    "cx": 32.5,
+    "cx": 52.0,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1795616256
+    "at": 1796566084
    }
   },
   "movie:87827": {
@@ -3771,6 +3789,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1795441023
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "cx": 92.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
    }
   },
   "movie:1895": {
@@ -4185,12 +4212,12 @@
   "movie:68718": {
    "tv": {
     "img": "https://assets.fanart.tv/fanart/django-unchained-511105d979ff3.jpg",
-    "cx": 51.9,
+    "cx": 51.5,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1795616256
+    "at": 1796566084
    }
   },
   "movie:28": {
@@ -5067,6 +5094,237 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1796326236
+   }
+  },
+  "movie:330459": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/star-wars-rogue-one-5803907b47d00.jpg",
+    "cx": 96.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "tv:1413": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+    "cx": 66.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:663": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/saw-iv-52912d5de4f0f.jpg",
+    "cx": 47.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:458156": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/john-wick-chapter-3--parabellum-5ccc50361b41d.jpg",
+    "cx": 47.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:9806": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+    "cx": 66.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "tv:113085": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/8LBocqwTy3m8hDtPRQ88IW40AEh.jpg",
+    "cx": 53.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:20025": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/rAleakTLVPwVAeDiZXVL1VFBGxO.jpg",
+    "cx": 66.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:1891": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+    "cx": 73.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:157336": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/interstellar-55de1444a57a9.jpg",
+    "cx": 56.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:807": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/isZn7KyQ9pfNxdJE576zRca5eWI.jpg",
+    "cx": 14.3,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:637": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+    "cx": 64.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:12477": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/aHaqZpOL7UyVu0nKqp3SMz0o2E1.jpg",
+    "cx": 67.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:98": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/gladiator-5699eb185ebaa.jpg",
+    "cx": 47.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:14537": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+    "cx": 50.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:8587": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+    "cx": 47.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:539": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/psycho-5c89f9b0cd63a.jpeg",
+    "cx": 75.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:1124": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/xEP8YuUoZ4rcbaio7fdF254O8KN.jpg",
+    "cx": 76.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:569094": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/9xfDWXAUbFXQK585JvByT5pEAhe.jpg",
+    "cx": 53.3,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:10681": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/walle-4fdb939b214e6.jpg",
+    "cx": 72.2,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:693134": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+    "cx": 45.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
+   }
+  },
+  "movie:299534": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/avengers-endgame-5cb61d3e33f0a.jpg",
+    "cx": 76.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796566084
    }
   }
  },
