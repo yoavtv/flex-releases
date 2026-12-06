@@ -275,6 +275,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791640862
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/stranger-things-57bb2cf02b633.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "movie:1263337": {
@@ -1129,6 +1137,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795616256
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/breaking-bad-50b0d8d3e7f5e.jpg",
+    "x": 0,
+    "y": 30.0,
+    "zoom": 1.06,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "tv:60059": {
@@ -2185,6 +2201,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1792082923
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/attack-on-titan-551eb271053e8.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "movie:1333100": {
@@ -3776,6 +3800,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1795440949
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/2YYOTdAI7vN4Iid3ckvtfr4NhTE.jpg",
+    "x": 42.6,
+    "y": 0,
+    "zoom": 1.2,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "movie:11": {
@@ -3950,6 +3982,14 @@
     ],
     "by": "yoavifon",
     "at": 1795538758
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/dexter-583183539e166.jpg",
+    "x": 100,
+    "y": 8.4,
+    "zoom": 1.08,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "tv:219937": {
@@ -4317,6 +4357,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795616256
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/auyEi4Xho43HFvVQnd42LzqBdiV.jpg",
+    "x": 0,
+    "y": 60.6,
+    "zoom": 1.06,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "tv:5920": {
@@ -5105,6 +5153,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/8mTHUXS3vwub5ZlovQkZ8veQUah.jpg",
+    "x": 100,
+    "y": 30.2,
+    "zoom": 1.08,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "tv:1413": {
@@ -5138,6 +5194,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/john-wick-chapter-3--parabellum-5cdd65a53488b.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "movie:9806": {
@@ -5149,6 +5213,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/se5Hxz7PArQZOG3Nx2bpfOhLhtV.jpg",
+    "x": 100,
+    "y": 21.9,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "tv:113085": {
@@ -5160,6 +5232,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/xV8DNHh6KnhgQR1Oipd93VFukhb.jpg",
+    "x": 0,
+    "y": 30.0,
+    "zoom": 1.1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   },
   "movie:20025": {
@@ -5338,6 +5418,27 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1796566420
+   }
+  },
+  "movie:25237": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/obp99WiH3FOLPg1MCsd4sOT28Ph.jpg",
+    "cx": 52.6,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
+   }
+  },
+  "movie:771": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/home-alone-5edb4963b099c.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796601494
    }
   }
  },
