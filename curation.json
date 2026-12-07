@@ -739,6 +739,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791655972
+   },
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/a-clockwork-orange-55975909e637f.jpg",
+    "cx": 86.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   },
   "movie:1949": {
@@ -925,6 +934,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791656425
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/6huSptAsqYg3wbsi1jbMognSgmp.jpg",
+    "cx": 58.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   },
   "movie:756999": {
@@ -1381,6 +1399,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791671024
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
+    "cx": 52.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   },
   "movie:30018": {
@@ -1860,6 +1887,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791752358
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+    "cx": 25.1,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   },
   "movie:740985": {
@@ -2545,6 +2581,15 @@
     "flip": true,
     "by": "yoavifon",
     "at": 1792091683
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+    "cx": 50.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   },
   "movie:43923": {
@@ -5439,6 +5484,248 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796601494
+   }
+  },
+  "movie:595": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/to-kill-a-mockingbird-553a90298b016.jpg",
+    "cx": 24.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:37165": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/s4WW0UZqUA6Y7TdT3fAHh7nPcTg.jpg",
+    "cx": 9.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:19": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/metropolis-5276c24bc4a5a.jpg",
+    "cx": 50.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:107": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/MNfRkGXbIGWTAUQStO8XHswcYh.jpg",
+    "cx": 56.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:329": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+    "cx": 50.1,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:600354": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/nSfh8LIdiYrsYFMOYpNdzB9i8jt.jpg",
+    "cx": 76.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:103": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/taxi-driver-5052bf8c7c449.jpg",
+    "cx": 11.3,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:521": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/mD6EAjfIr7CLdFlCIJjh7CJeWX3.jpg",
+    "cx": 56.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:752": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/sFEYsEfzTx7hhjetlNrme8B5OUo.jpg",
+    "cx": 44.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:640": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
+    "cx": 49.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:150540": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/o3i6AfTcWAuNvzAUV3q5lOmi6Gx.jpg",
+    "cx": 40.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:826": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
+    "cx": 72.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:548": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/tDn1dA52bQH9B85vilHeU7C83W1.jpg",
+    "cx": 91.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:3175": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/hnWvLihlKOoctTXrbmbHz80DNkR.jpg",
+    "cx": 53.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:2062": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/ratatouille-5148dd808def7.jpg",
+    "cx": 100,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:76341": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+    "cx": 65.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:70": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+    "cx": 44.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:8392": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/my-neighbor-totoro-57a79586c28b5.jpg",
+    "cx": 70.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:210577": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/1ufic9NSdolkgNkQSAVjlVp0uqn.jpg",
+    "cx": 66.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:585": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/monsters-inc-4fdba969e1482.jpg",
+    "cx": 51.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:1218925": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "cx": 49.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
+   }
+  },
+  "movie:1366": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/cysjVlMGM4pxSouAynVULjIWOW.jpg",
+    "cx": 100,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796652718
    }
   }
  },
