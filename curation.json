@@ -131,6 +131,14 @@
     ],
     "by": "yoavifon",
     "at": 1796193700
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/yHMJbIEBHnKYWh20XtxV16emwXT.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:1368337": {
@@ -1109,6 +1117,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1795536652
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/fight-club-6745cd5b146f8.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:33217": {
@@ -1576,6 +1592,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791671656
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/stand-by-me-5fd6fde401fb7.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:419430": {
@@ -2529,6 +2553,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1792091162
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/the-big-lebowski-574c10f45bfb9.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:367412": {
@@ -3613,6 +3645,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1794852472
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/spider-man-into-the-spider-verse-5b18ceba5d516.jpg",
+    "x": 43.2,
+    "y": 100,
+    "zoom": 1.14,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:1300968": {
@@ -4259,6 +4299,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795616256
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/wbQa0EnWUyRzQ5d1pHLNRlmsCUP.jpg",
+    "x": 0,
+    "y": 94.7,
+    "zoom": 1.21,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:512200": {
@@ -4270,6 +4318,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795616256
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/noMvJUYVB9LUJClftPbQT78TUlQ.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:240": {
@@ -5561,6 +5617,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796652718
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/taxi-driver-651233dce575a.jpeg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   },
   "movie:521": {
@@ -5726,6 +5790,106 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796652718
+   }
+  },
+  "movie:510": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/one-flew-over-the-cuckoos-nest-526f09a0ab00b.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:497": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/4DciiDvEMhQJyf4EaZErGjJZBAx.jpg",
+    "x": 100,
+    "y": 14.6,
+    "zoom": 1.23,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:11216": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/7lyq8hK0MhPHpUXdnqbFvZYSfkk.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:975": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/354kfjVb96mtFALMhBE6jzHGiA2.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:745": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/yvn2vLzisuhNb6I4GYzfEBRL8Yk.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:762": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/8apZe1cW55VTLvegseIpuEwAVZq.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:792": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/w1gAXQFs5UL9StGyXMaGgoe5JWr.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:375079": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/jBKNKgAz8qudiWuPirebcy0sDIZ.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:364": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/bkl2EXe1ILOn03anF42ZVdWQLwH.jpg",
+    "x": 56.2,
+    "y": 0,
+    "zoom": 1.29,
+    "by": "yoavifon",
+    "at": 1796653428
+   }
+  },
+  "movie:411": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-4fdbadc3cc054.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796653428
    }
   }
  },
