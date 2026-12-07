@@ -1032,6 +1032,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/logan-593d724705003.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:473033": {
@@ -1687,6 +1695,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791672532
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/solo-a-star-wars-story-5acd5ab5cec47.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:4922": {
@@ -3480,6 +3496,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/vCpuBNMySzFO9DxLyN57oHEWxNs.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1.03,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:87827": {
@@ -3928,6 +3952,14 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1795441085
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/mdpnlsdaPHYHNHsOmfIUQyGSeBt.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:155": {
@@ -4403,6 +4435,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795616256
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/aDbT76VvbZaqOwhXEBMRlDFY02B.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:490132": {
@@ -4686,6 +4726,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/captain-america-brave-new-world-67cabcb41b174.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:68721": {
@@ -4697,6 +4745,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/iron-man-3-5147fae0b09d5.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:49051": {
@@ -4708,6 +4764,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/the-hobbit-an-unexpected-journey-551aee8ace393.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:57158": {
@@ -4774,6 +4838,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1795618196
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/the-suicide-squad-60f1f6bc0947b.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "tv:84773": {
@@ -5440,6 +5512,14 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796566084
+   },
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/the-lion-king-552daa5895fa7.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   },
   "movie:539": {
@@ -5890,6 +5970,226 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796653428
+   }
+  },
+  "movie:500": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/reservoir-dogs-591fce555c837.jpg",
+    "x": 100,
+    "y": 0,
+    "zoom": 1.1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:16672": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/dib5FpHm0gtLyIkPFoCgqbPYtsF.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:6977": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/no-country-for-old-men-52fa61df43aec.jpg",
+    "x": 0,
+    "y": 25.0,
+    "zoom": 1.01,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:25376": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/ZOSPFuocPH8yKn3mq52vVQmoMK.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:265195": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/wild-tales-557221e7a75d7.jpeg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:11395": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/A7zjrjvBqM8M6e0MFfPs5dOP57p.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "tv:78191": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/phGijKDffNStFQH178uSUGkwVWG.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:413279": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/yq1Zr8mCVd0jWpoLO4u9RiUB8K7.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:533535": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/deadpool--wolverine-6678201b00d94.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "tv:66379": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/3MNgUtxgwLGCcMSIfh5L5xaasAo.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "tv:5028": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/mcD9zPkNoq0BEv4ULsjXUHTW3Wq.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:1281331": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/xyFVWsWmzfOo7zH7V27KKwPmwz2.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:37799": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/clW2ZGooxZE1N6f413U3AjdTYl6.jpg",
+    "x": 100,
+    "y": 0,
+    "zoom": 1.09,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:24": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/vXA0zPqGv8RQLv6R4AkG8HYEt2j.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:393": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/u7pUnjOwzmk6EmyUWcNOON8vktg.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:268": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/rBN6GPKUDZ6ZKAQiEZegZ0DZb6V.jpg",
+    "x": 56.0,
+    "y": 0,
+    "zoom": 1.38,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:181808": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/star-wars-episode-viii---the-last-jedi-59fd695aec8de.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "tv:4194": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/star-wars---the-clone-wars-52b120598d3f7.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "tv:60554": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/star-wars-rebels-5b0ec3d5d4ad5.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:140607": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/star-wars-episode-vii-562406c2623aa.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:1893": {
+   "tvpage": {
+    "img": "https://assets.fanart.tv/fanart/star-wars-episode-i---the-phantom-menace-554ee1f5c0f39.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
+   }
+  },
+  "movie:1894": {
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/qJR3jZHNSWv9XReiBlhGL2XmcIu.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796658065
    }
   }
  },
