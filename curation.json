@@ -160,6 +160,23 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1796659184
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+    "cx": 36.2,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796733158
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796733158
    }
   },
   "movie:670": {
@@ -2298,6 +2315,23 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1792083256
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/4wedanT1lnedGegqRpKkq2mgv1j.jpg",
+    "cx": 49.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796733158
+   },
+   "tvpage": {
+    "img": "https://image.tmdb.org/t/p/original/wapXJdevvOAKD9uKqay6LlIIVSr.jpg",
+    "x": 50.0,
+    "y": 30.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1796733158
    }
   },
   "movie:492999": {
