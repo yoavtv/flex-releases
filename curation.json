@@ -3336,15 +3336,15 @@
   },
   "tv:2288": {
    "page": {
-    "img": "https://assets.fanart.tv/fanart/prison-break-53ef15cb5d56b.jpg",
+    "img": "https://image.tmdb.org/t/p/original/evOwcUJCCwUNwyq9qZdhqMrDOIF.jpg",
     "x": 50.0,
-    "y": 22.0,
+    "y": 0.0,
     "tx": 0.0,
     "ty": 0.0,
     "zoom": 1.0,
     "flip": false,
     "by": "yoavifon",
-    "at": 1794660772
+    "at": 1797493480
    }
   },
   "tv:71912": {
