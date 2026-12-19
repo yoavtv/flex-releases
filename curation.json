@@ -6611,6 +6611,19 @@
     "by": "yoavifon",
     "at": 1797152400
    }
+  },
+  "movie:38365": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/wHmhObk0WNb5fL4Y5x4XWUhpLZ4.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1797678863
+   }
   }
  },
  "bad_posters": {}
