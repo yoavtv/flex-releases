@@ -6676,6 +6676,19 @@
     "by": "yoavifon",
     "at": 1797704627
    }
+  },
+  "movie:45243": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/the-hangover-part-ii-5076ebfd3ef49.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1797781755
+   }
   }
  },
  "bad_posters": {}
