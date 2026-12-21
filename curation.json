@@ -6727,6 +6727,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1797871978
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/C7wjXvGWRtfVyj94kxFUlEbUsz.jpg",
+    "cx": 80.6,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1797872004
    }
   }
  },
