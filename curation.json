@@ -6715,6 +6715,19 @@
     "by": "yoavifon",
     "at": 1797798681
    }
+  },
+  "movie:72105": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/ted-50757f1a7370e.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1797871978
+   }
   }
  },
  "bad_posters": {}
