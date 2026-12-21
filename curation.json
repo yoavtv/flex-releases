@@ -6772,6 +6772,19 @@
     "by": "yoavifon",
     "at": 1797877328
    }
+  },
+  "movie:1381273": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1797882495
+   }
   }
  },
  "bad_posters": {}
