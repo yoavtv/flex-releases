@@ -6900,6 +6900,19 @@
     "by": "yoavifon",
     "at": 1797951332
    }
+  },
+  "movie:1260649": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1797968165
+   }
   }
  },
  "bad_posters": {}
