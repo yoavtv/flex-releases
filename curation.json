@@ -867,6 +867,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1791656252
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/A45JEH83qjXhALOt5eKwCVkHPaa.jpg",
+    "cx": 64.3,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "movie:308266": {
@@ -3205,6 +3214,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1792148356
+   },
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/booksmart-5d66003227e9f.jpg",
+    "cx": 47.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "tv:1399": {
@@ -3222,13 +3240,13 @@
   },
   "tv:97546": {
    "tv": {
-    "img": "https://image.tmdb.org/t/p/original/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
-    "cx": 49.3,
+    "img": "https://assets.fanart.tv/fanart/ted-lasso-614276ed43a23.jpg",
+    "cx": 66.8,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1795616256
+    "at": 1798056215
    }
   },
   "movie:1170608": {
@@ -3399,6 +3417,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1792830198
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/cnpJnAUZmxB7BCzCVcPkTEHPkFF.jpg",
+    "cx": 74.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "movie:9837": {
@@ -4447,6 +4474,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1797874612
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
+    "cx": 49.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "tv:219937": {
@@ -5649,6 +5685,15 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1796157111
+   },
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/memento-52fbaa2a58ea6.jpg",
+    "cx": 50.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "movie:580489": {
@@ -6141,12 +6186,12 @@
   "movie:107": {
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/MNfRkGXbIGWTAUQStO8XHswcYh.jpg",
-    "cx": 56.8,
+    "cx": 53.8,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1796652718
+    "at": 1798056215
    }
   },
   "movie:329": {
@@ -6347,12 +6392,12 @@
   "movie:1366": {
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/cysjVlMGM4pxSouAynVULjIWOW.jpg",
-    "cx": 100,
+    "cx": 98.1,
     "x": 50.0,
     "y": 50.0,
     "zoom": 1,
     "by": "yoavifon",
-    "at": 1796652718
+    "at": 1798056215
    }
   },
   "movie:510": {
@@ -6725,6 +6770,15 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1797152400
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/71FfOJaPZV3TKemtgm8A38DMUJf.jpg",
+    "cx": 69.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "movie:438631": {
@@ -7125,6 +7179,15 @@
     ],
     "by": "yoavifon",
     "at": 1797951332
+   },
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/22-jump-street-547b48731f75d.jpg",
+    "cx": 55.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   },
   "movie:1260649": {
@@ -7485,6 +7548,191 @@
     "flip": false,
     "by": "yoavifon",
     "at": 1798050954
+   },
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+    "cx": 51.1,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:102899": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/ant-man-58f38fabbd4bd.jpg",
+    "cx": 12.2,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:168530": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/26kzS9nne6i4iB9UyDI6sqd1QRL.jpg",
+    "cx": 42.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:84958": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+    "cx": 51.2,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:566525": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/shang-chi-and-the-legend-of-the-ten-rings-612b9f3097b73.jpg",
+    "cx": 49.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:1273221": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
+    "cx": 55.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:64711": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/7ysNbTEttcxUq0MJwqWe3MO30Qy.jpg",
+    "cx": 45.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:295699": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/31M4Rty4wAeRqVuykwJqTKIh0Ed.jpg",
+    "cx": 36.1,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:64043": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/bJfLBmMBVitfEqrSi29CNoBVz0z.jpg",
+    "cx": 14.9,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:67070": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/hXdQ4MWsEOX6qg6VydKrLb3YJ4g.jpg",
+    "cx": 54.1,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:120467": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+    "cx": 50.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:1108427": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+    "cx": 48.7,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:49009": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/the-goldbergs-2013-5add18dd600ea.jpg",
+    "cx": 23.8,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "tv:502": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/mgztlkIJE463QjfcQG7b4912DNp.jpg",
+    "cx": 63.0,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:1400336": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg",
+    "cx": 76.4,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:675353": {
+   "tv": {
+    "img": "https://assets.fanart.tv/fanart/sonic-the-hedgehog-2-6216173056a21.jpg",
+    "cx": 40.5,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
+   }
+  },
+  "movie:137": {
+   "tv": {
+    "img": "https://image.tmdb.org/t/p/original/sefBjFZp4oBDmcOQvs9tUxPI7QI.jpg",
+    "cx": 59.3,
+    "x": 50.0,
+    "y": 50.0,
+    "zoom": 1,
+    "by": "yoavifon",
+    "at": 1798056215
    }
   }
  },
