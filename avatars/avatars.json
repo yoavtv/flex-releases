@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "shows": [
+  {
+   "name": "Captain Israel",
+   "ids": [
+    "captainisrael"
+   ]
+  }
+ ],
+ "avatars": {
+  "captainisrael": {
+   "name": "Captain Israel",
+   "color": "#4c75f0",
+   "rev": 8654888563
+  }
+ }
+}
