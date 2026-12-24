@@ -7834,6 +7834,19 @@
     "by": "yoavifon",
     "at": 1798126392
    }
+  },
+  "movie:930600": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/the-deliverance-66eaa1202521e.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1798126867
+   }
   }
  },
  "bad_posters": {}
