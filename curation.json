@@ -7769,6 +7769,19 @@
     "by": "yoavifon",
     "at": 1798109148
    }
+  },
+  "tv:224377": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/liHWCTCi3PK56P7fUJrxhu4OuJZ.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1798125262
+   }
   }
  },
  "bad_posters": {}
