@@ -7985,7 +7985,7 @@
   },
   "movie:30497": {
    "page": {
-    "img": "https://assets.fanart.tv/fanart/the-texas-chainsaw-massacre-5c8e68a02218e.jpg",
+    "img": "https://image.tmdb.org/t/p/original/2OOQ64iOnKVcpbHnU3honHozymD.jpg",
     "x": 50.0,
     "y": 0.0,
     "tx": 0.0,
@@ -7993,7 +7993,7 @@
     "zoom": 1.0,
     "flip": false,
     "by": "yoavifon",
-    "at": 1798228112
+    "at": 1798228123
    }
   }
  },
