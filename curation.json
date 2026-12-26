@@ -8008,6 +8008,19 @@
     "by": "yoavifon",
     "at": 1798228619
    }
+  },
+  "movie:567604": {
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/4e9bll75vd8wCO4aNwvW1p0vtHg.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1798293720
+   }
   }
  },
  "bad_posters": {}
