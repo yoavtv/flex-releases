@@ -8082,6 +8082,19 @@
     "by": "yoavifon",
     "at": 1798653001
    }
+  },
+  "tv:30981": {
+   "page": {
+    "img": "https://assets.fanart.tv/fanart/monster-56af5105558dc.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1798653239
+   }
   }
  },
  "bad_posters": {}
