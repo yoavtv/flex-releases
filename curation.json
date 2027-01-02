@@ -131,6 +131,17 @@
     "zoom": 1,
     "by": "yoavifon",
     "at": 1796653428
+   },
+   "page": {
+    "img": "https://image.tmdb.org/t/p/original/yHMJbIEBHnKYWh20XtxV16emwXT.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.0,
+    "ty": 0.0,
+    "zoom": 1.0,
+    "flip": false,
+    "by": "yoavifon",
+    "at": 1798893900
    }
   },
   "movie:1368337": {
