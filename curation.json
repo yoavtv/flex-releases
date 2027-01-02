@@ -2051,13 +2051,13 @@
    "page": {
     "img": "https://assets.fanart.tv/fanart/harry-potter-and-the-deathly-hallows-part-2-51b4d67380f0b.jpg",
     "x": 50.0,
-    "y": 22.0,
-    "tx": 0.0,
-    "ty": 0.0,
+    "y": 0.0,
+    "tx": 0.5,
+    "ty": 0.5,
     "zoom": 1.0,
     "flip": false,
     "by": "yoavifon",
-    "at": 1791752358
+    "at": 1798897399
    },
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
