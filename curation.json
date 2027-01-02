@@ -11,12 +11,15 @@
     "at": 1791639039
    },
    "page": {
-    "img": "https://image.tmdb.org/t/p/original/4tjxYg2AbOzzG9G1YuiT2NzYhlH.jpg",
-    "x": 51.4,
-    "y": 32.6,
+    "img": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+    "x": 50.0,
+    "y": 0.0,
+    "tx": 0.1,
+    "ty": 18.1,
     "zoom": 1.0,
+    "flip": false,
     "by": "yoavifon",
-    "at": 1791638984
+    "at": 1798893875
    },
    "card": {
     "img": "https://image.tmdb.org/t/p/original/5glivQffWJkRJttJ5g5LW14kmeC.jpg",
