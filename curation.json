@@ -2053,11 +2053,11 @@
     "x": 50.0,
     "y": 0.0,
     "tx": 0.5,
-    "ty": 0.5,
+    "ty": -0.5,
     "zoom": 1.0,
     "flip": false,
     "by": "yoavifon",
-    "at": 1798897399
+    "at": 1798897405
    },
    "tv": {
     "img": "https://image.tmdb.org/t/p/original/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
